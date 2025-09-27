@@ -1,86 +1,137 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Al Cor Non Si Comanda - Corigliano d'Otranto</title>
+  <title>Al Cor Non Si Comanda - Home</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-white text-gray-800">
 
-  <!-- Hero -->
-  <header class="relative bg-gradient-to-r from-pink-600 to-red-500 text-white">
-    <div class="max-w-6xl mx-auto px-6 py-24 text-center">
-      <h1 class="text-4xl md:text-6xl font-bold mb-4">Al Cor Non Si Comanda</h1>
-      <p class="text-lg md:text-2xl mb-6">Associazione culturale di Corigliano d'Otranto</p>
-      <a href="#eventi" class="bg-white text-pink-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
-        Scopri i nostri eventi
-      </a>
-    </div>
-  </header>
+<body class="bg-white text-gray-800 min-h-screen flex flex-col">
 
-  <!-- Eventi -->
-  <section id="eventi" class="max-w-6xl mx-auto px-6 py-16">
-    <h2 class="text-3xl font-bold mb-8 text-center">Eventi in programma</h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <!-- Card evento -->
-      <div class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
-        <img src="https://placehold.co/600x400" alt="Evento" class="w-full h-48 object-cover">
-        <div class="p-6">
-          <h3 class="text-xl font-semibold mb-2">Titolo Evento</h3>
-          <p class="text-sm text-gray-500 mb-2">12 Ottobre 2025 · Piazza San Nicola</p>
-          <p class="text-gray-700 mb-4">Descrizione breve dell’evento in programma.</p>
-          <a href="#" class="text-pink-600 font-semibold hover:underline">Scopri di più →</a>
-        </div>
+  <!-- Navbar -->
+  <nav class="bg-white shadow relative z-10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-pink-600">Al Cor Non Si Comanda</a>
+
+      <div class="hidden md:flex space-x-6">
+        <a href="index.html" class="text-gray-700 hover:text-pink-600">Home</a>
+        <a href="eventi.html" class="text-gray-700 hover:text-pink-600">Eventi</a>
+        <a href="chisiamo.html" class="text-gray-700 hover:text-pink-600">Chi siamo</a>
+        <a href="contatti.html" class="text-gray-700 hover:text-pink-600">Contatti</a>
       </div>
-      <!-- Copia altre cards -->
-    </div>
-  </section>
 
-  <!-- Instagram -->
-  <section id="instagram" class="bg-gray-50 py-16">
-    <div class="max-w-6xl mx-auto px-6">
+      <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="menu"
+      class="md:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white shadow rounded-b-2xl border-t border-gray-200">
+      <a href="index.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Home</a>
+      <a href="eventi.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Eventi</a>
+      <a href="chisiamo.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Chi
+        siamo</a>
+      <a href="contatti.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition">Contatti</a>
+    </div>
+  </nav>
+
+  <!-- Contenuto principale -->
+  <main class="flex-1">
+
+    <!-- Hero -->
+    <header class="relative bg-gradient-to-r from-pink-600 to-red-500 text-white text-center py-24 mt-4">
+      <div class="absolute inset-0 bg-black opacity-20"></div>
+      <div class="relative z-10">
+        <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Al Cor Non Si Comanda</h1>
+        <p class="text-xl mb-6 drop-shadow-md">Associazione culturale · Corigliano d'Otranto</p>
+        <a href="eventi.html"
+          class="bg-white text-pink-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition transform hover:-translate-y-1">
+          Scopri i nostri eventi
+        </a>
+      </div>
+    </header>
+
+    <!-- Instagram preview -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
       <h2 class="text-3xl font-bold mb-8 text-center">Dal nostro Instagram</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <div class="aspect-square bg-gray-200 rounded-lg"></div>
-        <div class="aspect-square bg-gray-200 rounded-lg"></div>
-        <div class="aspect-square bg-gray-200 rounded-lg"></div>
-        <div class="aspect-square bg-gray-200 rounded-lg"></div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Post 1 -->
+        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+          <blockquote class="instagram-media w-full"
+            data-instgrm-permalink="https://www.instagram.com/p/DPEQHZvAswn/?utm_source=ig_embed"
+            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
+          </blockquote>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+          <blockquote class="instagram-media w-full"
+            data-instgrm-permalink="https://www.instagram.com/p/DJBaWK6NHcJ/?utm_source=ig_embed"
+            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
+          </blockquote>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+          <blockquote class="instagram-media w-full"
+            data-instgrm-permalink="https://www.instagram.com/p/DIyKMr_NcGt/?utm_source=ig_embed"
+            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
+          </blockquote>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+          <blockquote class="instagram-media w-full"
+            data-instgrm-permalink="https://www.instagram.com/p/DC1BqNSuuEM/?utm_source=ig_embed"
+            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
+          </blockquote>
+        </div>
+
       </div>
       <div class="text-center mt-8">
-        <a href="https://instagram.com" target="_blank" class="text-pink-600 font-semibold hover:underline">
+        <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
+          class="text-pink-600 font-semibold hover:underline">
           Seguici su Instagram →
         </a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Info -->
-  <section id="chi-siamo" class="max-w-6xl mx-auto px-6 py-16">
-    <h2 class="text-3xl font-bold mb-6 text-center">Chi siamo</h2>
-    <p class="text-gray-700 text-lg text-center max-w-3xl mx-auto mb-8">
-      Siamo un’associazione culturale impegnata nella valorizzazione delle tradizioni e nella promozione di eventi artistici e sociali a Corigliano d’Otranto.
-    </p>
-    <div class="w-full h-64 bg-gray-200 rounded-lg overflow-hidden">
-      <!-- Embed Google Maps -->
-      <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3122.918!2d18.299!3d40.15"
-        class="w-full h-full border-0"
-        allowfullscreen="" loading="lazy"></iframe>
-    </div>
-  </section>
+  </main>
 
-  <!-- Footer -->
-  <footer class="bg-gray-900 text-gray-400 py-8">
-    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+  <!-- Footer homepg -->
+  <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+    <div class="max-w-6xl mx-auto px-6">
       <p>&copy; 2025 Al Cor Non Si Comanda · Corigliano d'Otranto</p>
-      <div class="flex gap-4 mt-4 md:mt-0">
-        <a href="#" class="hover:text-white">Facebook</a>
-        <a href="#" class="hover:text-white">Instagram</a>
-        <a href="#" class="hover:text-white">Contatti</a>
-      </div>
     </div>
   </footer>
 
+
+  <!-- Script toggle menu mobile -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    btn.addEventListener('click', () => {
+      if (menu.style.maxHeight && menu.style.maxHeight !== "0px") {
+        menu.style.maxHeight = "0px";
+      } else {
+        menu.style.maxHeight = menu.scrollHeight + "px";
+      }
+    });
+  </script>
+
+  <!-- Instagram embed script -->
+  <script async src="//www.instagram.com/embed.js"></script>
+
 </body>
+
 </html>

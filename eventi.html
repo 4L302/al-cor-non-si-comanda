@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventi - Al Cor Non Si Comanda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow relative z-10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold text-pink-600">Al Cor Non Si Comanda</a>
+
+      <!-- Menu desktop -->
+      <div class="hidden md:flex space-x-6">
+        <a href="index.html" class="text-gray-700 hover:text-pink-600">Home</a>
+        <a href="eventi.html" class="text-pink-600 font-semibold">Eventi</a>
+        <a href="chisiamo.html" class="text-gray-700 hover:text-pink-600">Chi siamo</a>
+        <a href="contatti.html" class="text-gray-700 hover:text-pink-600">Contatti</a>
+      </div>
+
+      <!-- Bottone menu mobile -->
+      <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu mobile a tendina (push content) -->
+    <div id="menu"
+      class="md:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white shadow rounded-b-2xl border-t border-gray-200">
+      <a href="index.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Home</a>
+      <a href="eventi.html"
+        class="block px-6 py-4 text-pink-600 font-semibold bg-pink-50 border-b border-gray-100">Eventi</a>
+      <a href="chisiamo.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Chi
+        siamo</a>
+      <a href="contatti.html"
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition">Contatti</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="bg-gradient-to-r from-pink-600 to-red-500 text-white text-center py-16">
+    <h1 class="text-4xl font-bold">I nostri eventi</h1>
+    <p class="text-lg mt-2">Scopri tutte le attività in programma</p>
+  </header>
+
+  <!-- Eventi -->
+  <main class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="border rounded-lg p-6 shadow hover:shadow-lg transition">
+        <h2 class="text-2xl font-semibold mb-2">Evento 1</h2>
+        <p class="text-gray-600 mb-4">Descrizione breve dell’evento.</p>
+        <span class="text-sm text-gray-500">📅 15 ottobre 2025</span>
+      </div>
+      <div class="border rounded-lg p-6 shadow hover:shadow-lg transition">
+        <h2 class="text-2xl font-semibold mb-2">Evento 2</h2>
+        <p class="text-gray-600 mb-4">Descrizione breve dell’evento.</p>
+        <span class="text-sm text-gray-500">📅 22 novembre 2025</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer comune -->
+  <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+    <div class="max-w-6xl mx-auto px-6">
+      <p>&copy; 2025 Al Cor Non Si Comanda · Corigliano d'Otranto</p>
+      <div class="mt-2">
+        <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
+          class="text-pink-600 hover:underline font-semibold">
+          Seguici su Instagram →
+        </a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Script toggle menu mobile -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    btn.addEventListener('click', () => {
+      if (menu.style.maxHeight && menu.style.maxHeight !== "0px") {
+        menu.style.maxHeight = "0px"; // chiude la tendina
+      } else {
+        menu.style.maxHeight = menu.scrollHeight + "px"; // apre spingendo il contenuto
+      }
+    });
+  </script>
+
+</body>
+
+</html>
