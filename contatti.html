@@ -4,70 +4,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contatti - Al Cor Non Si Comanda</title>
+  <title>Contatti - A Cor Non Si Comanda</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Leaflet CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <!-- FontAwesome CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
 </head>
 
 <body class="bg-white text-gray-800 min-h-screen flex flex-col">
 
   <!-- Navbar -->
-  <nav id="navbar"
-    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
     <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-      <!-- Logo -->
-      <a href="index.html" class="text-xl font-bold text-white transition-colors duration-300"
-        id="logo">Al Cor Non Si Comanda</a>
+      <a href="index.html" class="text-xl font-bold text-white transition-colors duration-300" id="logo">A Cor Non Si Comanda</a>
 
-      <!-- Menu desktop -->
       <div class="hidden md:flex space-x-6">
-        <a href="index.html"
-          class="relative group text-white transition-colors duration-300">
+        <a href="index.html" class="relative group text-white transition-colors duration-300">
           Home
-          <span
-            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+          <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
         </a>
-        <a href="eventi.html"
-          class="relative group text-white transition-colors duration-300">
+        <a href="eventi.html" class="relative group text-white transition-colors duration-300">
           Eventi
-          <span
-            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+          <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
         </a>
-        <a href="chisiamo.html"
-          class="relative group text-white transition-colors duration-300">
+        <a href="chisiamo.html" class="relative group text-white transition-colors duration-300">
           Chi siamo
-          <span
-            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+          <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
         </a>
-        <a href="contatti.html"
-          class="relative group font-semibold text-white transition-colors duration-300">
+        <a href="contatti.html" class="relative group font-semibold text-white transition-colors duration-300">
           Contatti
           <span class="absolute left-0 bottom-0 w-full h-0.5 bg-pink-600"></span>
         </a>
       </div>
 
-      <!-- Bottone menu mobile -->
       <button id="menu-btn" class="md:hidden text-white focus:outline-none">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none"
           viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round"
-            stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
     </div>
 
-    <!-- Menu mobile -->
-    <div id="menu"
-      class="md:hidden max-h-0 overflow-hidden bg-white shadow rounded-b-2xl border-t border-gray-200 transition-all duration-300">
-      <a href="index.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Home</a>
-      <a href="eventi.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Eventi</a>
-      <a href="chisiamo.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Chi siamo</a>
-      <a href="contatti.html"
-        class="block px-6 py-4 text-pink-600 font-semibold bg-pink-50">Contatti</a>
+    <div id="menu" class="md:hidden max-h-0 overflow-hidden bg-white shadow rounded-b-2xl border-t border-gray-200 transition-all duration-300">
+      <a href="index.html" class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Home</a>
+      <a href="eventi.html" class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Eventi</a>
+      <a href="chisiamo.html" class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Chi siamo</a>
+      <a href="contatti.html" class="block px-6 py-4 text-pink-600 font-semibold bg-pink-50 border-b border-gray-100">Contatti</a>
     </div>
   </nav>
 
@@ -75,71 +57,69 @@
   <header class="relative bg-gradient-to-r from-pink-600 to-red-500 text-white text-center py-32">
     <div class="absolute inset-0 bg-black opacity-20"></div>
     <div class="relative z-10">
-      <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Contattaci</h1>
-      <p class="text-xl mb-6 drop-shadow-md">Resta in contatto con Al Cor Non Si Comanda</p>
+      <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Contatti</h1>
+      <p class="text-xl mb-6 drop-shadow-md">Scrivici o seguici sui nostri social</p>
     </div>
   </header>
 
-  <!-- Contenuto -->
-  <main class="max-w-6xl mx-auto px-6 py-16 flex-1 space-y-16">
+  <!-- Contatti -->
+  <main class="flex-1 max-w-4xl mx-auto px-6 py-16 space-y-8 text-lg text-gray-700">
+    <div class="space-y-4">
+      <p><strong>Email:</strong> <a href="mailto:info@acoronsicomanda.it" class="text-pink-600 hover:underline">...</a></p>
+      <p><strong>Telefono:</strong> <a href="tel:+390831123456" class="text-pink-600 hover:underline">...</a></p>
+      <p><strong>Indirizzo:</strong> Via Giuseppe Mazzini 44, Corigliano d'Otranto, LE, Italia</p>
+    </div>
 
-    <!-- Info contatti -->
-    <section class="text-center space-y-4">
-      <h2 class="text-3xl font-bold mb-4">I nostri recapiti</h2>
-      <p class="text-gray-700">📍 Via Giuseppe Mazzini 44, Corigliano d’Otranto (LE)</p>
-      <p class="text-gray-700">📞 +39 XXX XXX XXXX</p>
-      <p class="text-gray-700">✉️ ...@gmail.com</p>
-      <div class="flex justify-center gap-6 mt-4">
-        <a href="https://facebook.com" target="_blank" class="text-pink-600 hover:underline">Facebook</a>
-        <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
-          class="text-pink-600 hover:underline">Instagram</a>
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl font-semibold mb-4">Seguici sui social</h2>
+        <div class="flex gap-6 text-3xl sm:text-4xl md:text-5xl">
+          <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
+             class="text-pink-600 transition transform hover:text-pink-800 hover:scale-125">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://facebook.com" target="_blank"
+             class="text-pink-600 transition transform hover:text-pink-800 hover:scale-125">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+        </div>
       </div>
-    </section>
 
-    <!-- Form contatti -->
-    <section>
-      <h2 class="text-2xl font-semibold mb-6 text-center">Scrivici un messaggio</h2>
-      <form class="max-w-2xl mx-auto space-y-4" name="contact" method="POST" data-netlify="true">
-        <input type="hidden" name="form-name" value="contact">
-        <div>
-          <label class="block text-gray-700 mb-1">Nome</label>
-          <input type="text" name="nome" required
-            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-pink-500">
-        </div>
-        <div>
-          <label class="block text-gray-700 mb-1">Email</label>
-          <input type="email" name="email" required
-            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-pink-500">
-        </div>
-        <div>
-          <label class="block text-gray-700 mb-1">Messaggio</label>
-          <textarea name="messaggio" rows="5" required
-            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-pink-500"></textarea>
-        </div>
-        <button type="submit"
-          class="bg-pink-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-pink-700 transition">
-          Invia
-        </button>
-      </form>
-    </section>
+      <div>
+        <h2 class="text-2xl font-semibold mb-4">Scrivici un messaggio</h2>
+        <form class="space-y-4">
+          <input type="text" placeholder="Nome" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-600">
+          <input type="email" placeholder="Email" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-600">
+          <textarea placeholder="Messaggio" class="w-full border border-gray-300 rounded px-4 py-2 h-32 focus:outline-none focus:ring-2 focus:ring-pink-600"></textarea>
+          <button type="submit" class="bg-pink-600 text-white px-6 py-3 rounded font-semibold hover:bg-pink-700 transition">Invia</button>
+        </form>
+      </div>
+    </div>
 
-    <!-- Mappa interattiva -->
-    <section>
-      <h2 class="text-2xl font-semibold mb-6 text-center">Dove siamo</h2>
-      <div id="map" class="w-full h-96 rounded-lg overflow-hidden shadow"></div>
-      <p class="text-center text-gray-700 mt-2">📍 Via Giuseppe Mazzini 44, Corigliano d’Otranto (LE)</p>
-    </section>
-
+    <!-- Mappa Google -->
+    <div class="mt-16">
+      <h2 class="text-2xl font-semibold mb-4">Dove siamo</h2>
+      <div class="rounded-xl overflow-hidden shadow-lg">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3116.690873635843!2d18.299!3d40.137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1343f6d08b6f6d4f%3A0x4!2sVia%20Giuseppe%20Mazzini%2C%2044%2C%2073050%20Corigliano%20d&#39;Otranto%20LE!5e0!3m2!1sit!2sit!4v1700000000000"
+          width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
   </main>
 
   <!-- Footer -->
   <footer class="bg-gray-900 text-gray-400 py-8 text-center">
-    <div class="max-w-6xl mx-auto px-6">
-      <p>&copy; 2025 Al Cor Non Si Comanda · Corigliano d'Otranto</p>
-      <div class="mt-2">
+    <div class="max-w-6xl mx-auto px-6 space-y-2">
+      <p>&copy; 2025 A Cor Non Si Comanda · Corigliano d'Otranto</p>
+      <div class="flex justify-center gap-6 mt-4 text-3xl sm:text-4xl md:text-5xl">
         <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
-          class="text-pink-600 hover:underline font-semibold">
-          Seguici su Instagram →
+           class="text-pink-600 transition transform hover:text-pink-800 hover:scale-125">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank"
+           class="text-pink-600 transition transform hover:text-pink-800 hover:scale-125">
+          <i class="fab fa-facebook-f"></i>
         </a>
       </div>
     </div>
@@ -153,7 +133,6 @@
       menu.style.maxHeight = (menu.style.maxHeight && menu.style.maxHeight !== "0px") ? "0px" : menu.scrollHeight + "px";
     });
 
-    // Navbar scroll effect
     const navbar = document.getElementById('navbar');
     const logo = document.getElementById('logo');
     window.addEventListener('scroll', () => {
@@ -179,19 +158,5 @@
     });
   </script>
 
-  <!-- Leaflet JS -->
-  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-  <script>
-    const lat = 40.158841;
-    const lng = 18.260899;
-    const map = L.map('map').setView([lat, lng], 17);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-    }).addTo(map);
-    const marker = L.marker([lat, lng]).addTo(map);
-    marker.bindPopup("<b>Al Cor Non Si Comanda</b><br>Via Giuseppe Mazzini 44, Corigliano d’Otranto").openPopup();
-  </script>
-
 </body>
-
 </html>

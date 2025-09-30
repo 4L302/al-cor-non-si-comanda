@@ -4,65 +4,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chi siamo - Al Cor Non Si Comanda</title>
+  <title>Chi siamo - A Cor Non Si Comanda</title>
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FontAwesome CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
 </head>
 
 <body class="bg-white text-gray-800 min-h-screen flex flex-col">
 
   <!-- Navbar -->
-  <nav id="navbar"
-    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
     <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-      <!-- Logo -->
-      <a href="index.html" class="text-xl font-bold text-white transition-colors duration-300"
-        id="logo">Al Cor Non Si Comanda</a>
+      <a href="index.html" class="text-xl font-bold text-white transition-colors duration-300" id="logo">A Cor Non Si Comanda</a>
 
-      <!-- Menu desktop -->
       <div class="hidden md:flex space-x-6">
-        <a href="index.html"
-          class="relative group text-white transition-colors duration-300">
+        <a href="index.html" class="relative group text-white transition-colors duration-300">
           Home
           <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
         </a>
-        <a href="eventi.html"
-          class="relative group text-white transition-colors duration-300">
+        <a href="eventi.html" class="relative group text-white transition-colors duration-300">
           Eventi
           <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
         </a>
-        <a href="chisiamo.html"
-          class="relative group font-semibold text-white transition-colors duration-300">
+        <a href="chisiamo.html" class="relative group font-semibold text-white transition-colors duration-300">
           Chi siamo
           <span class="absolute left-0 bottom-0 w-full h-0.5 bg-pink-600"></span>
         </a>
-        <a href="contatti.html"
-          class="relative group text-white transition-colors duration-300">
+        <a href="contatti.html" class="relative group text-white transition-colors duration-300">
           Contatti
           <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
         </a>
       </div>
 
-      <!-- Bottone menu mobile -->
       <button id="menu-btn" class="md:hidden text-white focus:outline-none">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none"
           viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round"
-            stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
     </div>
 
-    <!-- Menu mobile -->
-    <div id="menu"
-      class="md:hidden max-h-0 overflow-hidden bg-white shadow rounded-b-2xl border-t border-gray-200 transition-all duration-300">
-      <a href="index.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Home</a>
-      <a href="eventi.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Eventi</a>
-      <a href="chisiamo.html"
-        class="block px-6 py-4 text-pink-600 font-semibold bg-pink-50 border-b border-gray-100">Chi siamo</a>
-      <a href="contatti.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600">Contatti</a>
+    <div id="menu" class="md:hidden max-h-0 overflow-hidden bg-white shadow rounded-b-2xl border-t border-gray-200 transition-all duration-300">
+      <a href="index.html" class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Home</a>
+      <a href="eventi.html" class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Eventi</a>
+      <a href="chisiamo.html" class="block px-6 py-4 text-pink-600 font-semibold bg-pink-50 border-b border-gray-100">Chi siamo</a>
+      <a href="contatti.html" class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600">Contatti</a>
     </div>
   </nav>
 
@@ -71,27 +58,45 @@
     <div class="absolute inset-0 bg-black opacity-20"></div>
     <div class="relative z-10">
       <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Chi siamo</h1>
-      <p class="text-xl mb-6 drop-shadow-md">La nostra storia e i nostri valori</p>
+      <p class="text-xl mb-6 drop-shadow-md">La nostra storia, i nostri valori e la nostra missione</p>
     </div>
   </header>
 
   <!-- Contenuto -->
-  <main class="flex-1 max-w-4xl mx-auto px-6 py-16 space-y-6 text-lg leading-relaxed text-gray-700">
-    <p>L’associazione <strong>Al Cor Non Si Comanda</strong> nasce con l’obiettivo di valorizzare la cultura e le tradizioni del Salento.</p>
-    <p>Ci impegniamo nell’organizzazione di eventi culturali, musicali e sociali, con la volontà di unire persone e generazioni diverse.</p>
-    <p>Il nostro nome rappresenta la spontaneità delle passioni e dei sentimenti che guidano le nostre iniziative.</p>
+  <main class="flex-1 max-w-4xl mx-auto px-6 py-16 space-y-12 text-lg leading-relaxed text-gray-700">
+
+    <section class="space-y-6">
+      <h2 class="text-3xl font-bold text-pink-600 mb-4">La nostra storia</h2>
+      <p>L’associazione <strong>A Cor Non Si Comanda</strong> nasce con l’obiettivo di valorizzare la cultura e le tradizioni del Salento.</p>
+      <p>Ci impegniamo nell’organizzazione di eventi culturali, musicali e sociali, con la volontà di unire persone e generazioni diverse.</p>
+    </section>
+
+    <section class="space-y-6">
+      <h2 class="text-3xl font-bold text-pink-600 mb-4">I nostri valori</h2>
+      <p>Il nostro nome rappresenta la spontaneità delle passioni e dei sentimenti che guidano tutte le nostre iniziative. Crediamo in inclusione, partecipazione e condivisione culturale.</p>
+      <p>La nostra missione è creare un ponte tra tradizione e modernità, promuovendo esperienze culturali che siano accessibili a tutti.</p>
+    </section>
+
+    <section class="space-y-6">
+      <h2 class="text-3xl font-bold text-pink-600 mb-4">Seguici sui social</h2>
+      <div class="flex gap-6 text-3xl sm:text-4xl md:text-5xl">
+        <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
+           class="text-pink-600 transition transform hover:text-pink-800 hover:scale-125">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank"
+           class="text-pink-600 transition transform hover:text-pink-800 hover:scale-125">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+      </div>
+    </section>
+
   </main>
 
   <!-- Footer -->
   <footer class="bg-gray-900 text-gray-400 py-8 text-center">
-    <div class="max-w-6xl mx-auto px-6">
-      <p>&copy; 2025 Al Cor Non Si Comanda · Corigliano d'Otranto</p>
-      <div class="mt-2">
-        <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
-          class="text-pink-600 hover:underline font-semibold">
-          Seguici su Instagram →
-        </a>
-      </div>
+    <div class="max-w-6xl mx-auto px-6 space-y-2">
+      <p>&copy; 2025 A Cor Non Si Comanda · Corigliano d'Otranto</p>
     </div>
   </footer>
 
@@ -103,7 +108,6 @@
       menu.style.maxHeight = (menu.style.maxHeight && menu.style.maxHeight !== "0px") ? "0px" : menu.scrollHeight + "px";
     });
 
-    // Navbar scroll effect
     const navbar = document.getElementById('navbar');
     const logo = document.getElementById('logo');
     window.addEventListener('scroll', () => {
