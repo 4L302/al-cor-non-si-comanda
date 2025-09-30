@@ -11,35 +11,63 @@
 <body class="bg-white text-gray-800 min-h-screen flex flex-col">
 
   <!-- Navbar -->
-  <nav class="bg-white shadow relative z-10">
+  <nav id="navbar"
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
     <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-      <a href="index.html" class="text-xl font-bold text-pink-600">Al Cor Non Si Comanda</a>
+      <!-- Logo -->
+      <a href="index.html" class="text-xl font-bold text-white transition-colors duration-300"
+        id="logo">Al Cor Non Si Comanda</a>
 
+      <!-- Menu desktop -->
       <div class="hidden md:flex space-x-6">
-        <a href="index.html" class="text-gray-700 hover:text-pink-600">Home</a>
-        <a href="eventi.html" class="text-gray-700 hover:text-pink-600">Eventi</a>
-        <a href="chisiamo.html" class="text-gray-700 hover:text-pink-600">Chi siamo</a>
-        <a href="contatti.html" class="text-gray-700 hover:text-pink-600">Contatti</a>
+        <a href="index.html"
+          class="relative group text-white transition-colors duration-300">
+          Home
+          <span
+            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+        </a>
+        <a href="eventi.html"
+          class="relative group text-white transition-colors duration-300">
+          Eventi
+          <span
+            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+        </a>
+        <a href="chisiamo.html"
+          class="relative group text-white transition-colors duration-300">
+          Chi siamo
+          <span
+            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+        </a>
+        <a href="contatti.html"
+          class="relative group text-white transition-colors duration-300">
+          Contatti
+          <span
+            class="absolute left-0 bottom-0 w-0 h-0.5 bg-pink-600 transition-all group-hover:w-full"></span>
+        </a>
       </div>
 
-      <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      <!-- Bottone menu mobile -->
+      <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
     </div>
 
+    <!-- Menu mobile -->
     <div id="menu"
-      class="md:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white shadow rounded-b-2xl border-t border-gray-200">
+      class="md:hidden max-h-0 overflow-hidden bg-white shadow rounded-b-2xl border-t border-gray-200 transition-all duration-300">
       <a href="index.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Home</a>
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Home</a>
       <a href="eventi.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Eventi</a>
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Eventi</a>
       <a href="chisiamo.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition border-b border-gray-100">Chi
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 border-b border-gray-100">Chi
         siamo</a>
       <a href="contatti.html"
-        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600 transition">Contatti</a>
+        class="block px-6 py-4 text-gray-700 font-medium hover:bg-pink-50 hover:text-pink-600">Contatti</a>
     </div>
   </nav>
 
@@ -47,57 +75,58 @@
   <main class="flex-1">
 
     <!-- Hero -->
-    <header class="relative bg-gradient-to-r from-pink-600 to-red-500 text-white text-center py-24 mt-4">
+    <header
+      class="relative bg-gradient-to-r from-pink-600 to-red-500 text-white text-center py-32">
       <div class="absolute inset-0 bg-black opacity-20"></div>
-      <div class="relative z-10">
+      <div class="relative z-10 max-w-3xl mx-auto">
         <h1 class="text-5xl font-bold mb-4 drop-shadow-lg">Al Cor Non Si Comanda</h1>
         <p class="text-xl mb-6 drop-shadow-md">Associazione culturale · Corigliano d'Otranto</p>
         <a href="eventi.html"
-          class="bg-white text-pink-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition transform hover:-translate-y-1">
+          class="bg-white text-pink-600 px-8 py-3 rounded-full font-semibold shadow hover:bg-gray-100 transition transform hover:-translate-y-1">
           Scopri i nostri eventi
         </a>
       </div>
     </header>
 
     <!-- Instagram preview -->
-    <section class="max-w-6xl mx-auto px-6 py-16">
-      <h2 class="text-3xl font-bold mb-8 text-center">Dal nostro Instagram</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <section class="max-w-6xl mx-auto px-6 py-20">
+      <h2 class="text-3xl font-bold mb-12 text-center">Dal nostro Instagram</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
         <!-- Post 1 -->
-        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+        <div
+          class="overflow-hidden rounded-xl shadow hover:shadow-lg transition transform hover:-translate-y-1">
           <blockquote class="instagram-media w-full"
             data-instgrm-permalink="https://www.instagram.com/p/DPEQHZvAswn/?utm_source=ig_embed"
-            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
-          </blockquote>
+            data-instgrm-version="14"></blockquote>
         </div>
 
         <!-- Post 2 -->
-        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+        <div
+          class="overflow-hidden rounded-xl shadow hover:shadow-lg transition transform hover:-translate-y-1">
           <blockquote class="instagram-media w-full"
             data-instgrm-permalink="https://www.instagram.com/p/DJBaWK6NHcJ/?utm_source=ig_embed"
-            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
-          </blockquote>
+            data-instgrm-version="14"></blockquote>
         </div>
 
         <!-- Post 3 -->
-        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+        <div
+          class="overflow-hidden rounded-xl shadow hover:shadow-lg transition transform hover:-translate-y-1">
           <blockquote class="instagram-media w-full"
             data-instgrm-permalink="https://www.instagram.com/p/DIyKMr_NcGt/?utm_source=ig_embed"
-            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
-          </blockquote>
+            data-instgrm-version="14"></blockquote>
         </div>
 
         <!-- Post 4 -->
-        <div class="overflow-hidden rounded-xl shadow hover:shadow-lg transition">
+        <div
+          class="overflow-hidden rounded-xl shadow hover:shadow-lg transition transform hover:-translate-y-1">
           <blockquote class="instagram-media w-full"
             data-instgrm-permalink="https://www.instagram.com/p/DC1BqNSuuEM/?utm_source=ig_embed"
-            data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; padding:0; width:100%;">
-          </blockquote>
+            data-instgrm-version="14"></blockquote>
         </div>
 
       </div>
-      <div class="text-center mt-8">
+      <div class="text-center mt-12">
         <a href="https://www.instagram.com/a_cor_non_si_comanda.aps" target="_blank"
           class="text-pink-600 font-semibold hover:underline">
           Seguici su Instagram →
@@ -107,24 +136,47 @@
 
   </main>
 
-  <!-- Footer homepg -->
+  <!-- Footer -->
   <footer class="bg-gray-900 text-gray-400 py-8 text-center">
     <div class="max-w-6xl mx-auto px-6">
       <p>&copy; 2025 Al Cor Non Si Comanda · Corigliano d'Otranto</p>
     </div>
   </footer>
 
-
   <!-- Script toggle menu mobile -->
   <script>
     const btn = document.getElementById('menu-btn');
     const menu = document.getElementById('menu');
-
     btn.addEventListener('click', () => {
       if (menu.style.maxHeight && menu.style.maxHeight !== "0px") {
         menu.style.maxHeight = "0px";
       } else {
         menu.style.maxHeight = menu.scrollHeight + "px";
+      }
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    const logo = document.getElementById('logo');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add("bg-white", "shadow");
+        navbar.classList.remove("bg-transparent");
+        logo.classList.remove("text-white");
+        logo.classList.add("text-pink-600");
+        document.querySelectorAll('#navbar .md\\:flex a').forEach(link => {
+          link.classList.remove("text-white");
+          link.classList.add("text-gray-700");
+        });
+      } else {
+        navbar.classList.remove("bg-white", "shadow");
+        navbar.classList.add("bg-transparent");
+        logo.classList.add("text-white");
+        logo.classList.remove("text-pink-600");
+        document.querySelectorAll('#navbar .md\\:flex a').forEach(link => {
+          link.classList.add("text-white");
+          link.classList.remove("text-gray-700");
+        });
       }
     });
   </script>
